@@ -13,7 +13,7 @@
         "maxResults": 1,
         "filters": {
           "labelIds": [
-            "Label_7068341150425341589"
+            "YOUR_GMAIL_LABEL_ID"
           ]
         },
         "options": {}
@@ -92,9 +92,9 @@
         "resource": "calendar",
         "calendar": {
           "__rl": true,
-          "value": "heintayza77777@gmail.com",
+          "value": "YOUR_CALENDAR_EMAIL@gmail.com",
           "mode": "list",
-          "cachedResultName": "heintayza77777@gmail.com"
+          "cachedResultName": "YOUR_CALENDAR_EMAIL@gmail.com"
         },
         "timeMin": "={{ $('AI Agent').item.json.output.startDateTime }}",
         "timeMax": "={{ DateTime.fromISO($('AI Agent').item.json.output.startDateTime).plus({ minutes: $('AI Agent').item.json.output.durationMinutes }).toISO() }}",
@@ -153,9 +153,9 @@
       "parameters": {
         "calendar": {
           "__rl": true,
-          "value": "heintayza77777@gmail.com",
+          "value": "YOUR_CALENDAR_EMAIL@gmail.com",
           "mode": "list",
-          "cachedResultName": "heintayza77777@gmail.com"
+          "cachedResultName": "YOUR_CALENDAR_EMAIL@gmail.com"
         },
         "start": "={{ $('AI Agent').item.json.output.startDateTime }}",
         "end": "={{ DateTime.fromISO($('AI Agent').item.json.output.startDateTime).plus({ minutes: $('AI Agent').item.json.output.durationMinutes }).toISO() }}",
@@ -322,7 +322,6 @@
   },
   "pinData": {},
   "meta": {
-    "templateCredsSetupCompleted": true,
-    "instanceId": "f23239bc0d817522f546f4d7a3b9a6ee354b2b9eae00e43ae92f1a07486ae5e4"
+    "templateCredsSetupCompleted": true
   }
 }

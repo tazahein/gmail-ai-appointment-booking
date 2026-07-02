@@ -1,34 +1,30 @@
-# Credentials & secrets — NEVER commit these
+# --- Secrets & credentials (safety net — never commit these) ---
 .env
 .env.*
-*.key
 *.pem
-credentials.json
-secrets.json
-*-credentials.json
+*.key
+*credentials*
+*secrets*
+*token*
+!**/README.md
 
-# n8n local data (if running self-hosted locally)
+# --- n8n local artifacts ---
 .n8n/
-n8n-data/
+*.sqlite
+*.backup.json
 
-# macOS
+# --- macOS ---
 .DS_Store
 .AppleDouble
 .LSOverride
-Icon
-._*
 
-# Editor / IDE
+# --- Editors ---
 .vscode/
 .idea/
 *.swp
-*.swo
 
-# Logs & temp
-*.log
-*.tmp
-tmp/
-
-# Node (if any tooling added later)
+# --- Node / misc (if you add helper scripts later) ---
 node_modules/
 npm-debug.log*
+__pycache__/
+*.pyc
